@@ -1,8 +1,8 @@
 :root {
-  --primary: #2f6fb0;
-  --primary-dark: #1f4f82;
+  --primary: #110030;
+  --primary-dark: #420647;
   --primary-soft: #e8f1fb;
-  --text: #1f2933;
+  --text:  lightgoldenrodyellow;
   --text-muted: #5b6770;
   --surface: rgba(255, 255, 255, 0.92);
   --border: rgba(0, 0, 0, 0.08);
@@ -26,8 +26,8 @@ body {
   padding: 48px 20px;
   font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   color: var(--text);
-  background-color: #f2f2f2;
-  background-image: url("realistic-solid-gold-background-free-vector.jpg");
+  background-color:lightgoldenrodyellow;
+  background-image: url("fon/01a255fb-093e-7460-b41d-e17ee4a421fc.png");
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
@@ -38,8 +38,10 @@ h1 {
   padding: 12px 24px;
   font-size: 2rem;
   font-weight: 700;
-  color: var(--text);
+  color: lightgoldenrodyellow;
   background-color: var(--surface);
+  background-image: url("fon/photo_2026-12-08_17-28-50.jpg");
+  background-position: -5px -10px;
   border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
@@ -48,28 +50,38 @@ p {
   margin: 0;
   padding: 10px 20px;
   font-size: 1rem;
-  color: var(--text-muted);
+  color: lightgoldenrodyellow;
   background-color: var(--surface);
+  background-image: url("fon/photo_2026-12-08_17-28-50.jpg");
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover;
   border-radius: 999px;
   box-shadow: var(--shadow);
 }
 
 #token-count {
   font-weight: 700;
-  color: var(--primary);
+  color: blueviolet;
 }
 
 #create-token {
   padding: 12px 28px;
   font-size: 1rem;
   font-weight: 600;
-  color: #fff;
+  color: lightgoldenrodyellow;
   background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  background-image: url("fon/photo_2026-12-08_17-28-50.jpg");
+  background-position: 0px 20px;
+  background-size: cover;
   border: none;
   border-radius: 999px;
   cursor: pointer;
   box-shadow: 0 6px 16px rgba(47, 111, 176, 0.35);
-  transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition),
+    background var(--transition);
 }
 
 #create-token:hover {
@@ -102,7 +114,9 @@ p {
 #tasks li {
   border-bottom: 1px solid var(--border);
   background-color: transparent;
-  transition: background-color var(--transition), transform var(--transition);
+  transition:
+    background-color var(--transition),
+    transform var(--transition);
 }
 
 #tasks li:last-child {
@@ -122,13 +136,15 @@ p {
   display: block;
   padding: 14px 18px;
   text-decoration: none;
-  color: var(--primary);
+  color: lightgoldenrodyellow;
   font-weight: 500;
-  transition: color var(--transition), padding-left var(--transition);
+  transition:
+    color var(--transition),
+    padding-left var(--transition);
 }
 
 #tasks li a:hover {
-  color: var(--primary-dark);
+  color: lightgoldenrodyellow;
   padding-left: 24px;
 }
 
@@ -162,6 +178,9 @@ p {
   gap: 12px;
   padding: 12px 18px;
   background-color: var(--surface);
+  background-image: url("fon/photo_2026-12-08_17-28-50.jpg");
+  background-position: center;
+  background-size: cover;
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   font-weight: 500;
@@ -171,12 +190,14 @@ p {
   padding: 8px 18px;
   font-size: 0.95rem;
   font-weight: 600;
-  color: #fff;
+  color: lightgoldenrodyellow;
   background: linear-gradient(135deg, var(--primary), var(--primary-dark));
   border: none;
   border-radius: 999px;
   cursor: pointer;
-  transition: transform var(--transition), box-shadow var(--transition);
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition);
 }
 
 .buy-track:hover {

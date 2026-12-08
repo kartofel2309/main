@@ -91,7 +91,7 @@ updateTasks();
 // Один общий плеер на всю страницу
 const trackPlayer = new Audio();
 let currentTrackButton = null;
-const TRACK_PRICE = 20;
+const TRACK_PRICE = 10;
 
 // Списание токенов за трек. Возвращает true, если трек доступен для прослушивания
 function buyTrack(fileName) {
